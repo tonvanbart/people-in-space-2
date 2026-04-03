@@ -2,7 +2,7 @@ import os
 
 from jinja2 import Environment, FileSystemLoader
 
-from app import fetch_and_group
+from data import fetch_and_group
 
 OUTPUT_DIR = "_site"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "index.html")
