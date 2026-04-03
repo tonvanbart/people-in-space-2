@@ -39,6 +39,7 @@
             width: 100%;
             height: 200px;
             object-fit: cover;
+            background: #21262d;
         }
         .card .info {
             padding: 0.75rem;
@@ -60,7 +61,7 @@
     <div class="cards">
         {% for person in people %}
         <div class="card">
-            <img src="{{ person.image }}" alt="{{ person.name }}">
+            <img src="{{ person.image }}" alt="{{ person.name }}" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMjAwIj48cmVjdCBmaWxsPSIjMjEyNjJkIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjIwMCIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iNzUiIHI9IjM1IiBmaWxsPSIjOGI5NDllIi8+PGVsbGlwc2UgY3g9IjkwIiBjeT0iMTg1IiByeD0iNjAiIHJ5PSI1NSIgZmlsbD0iIzhiOTQ5ZSIvPjwvc3ZnPgo='">
             <div class="info">
                 <div class="name">{{ person.name }}</div>
                 <div class="detail">{{ person.country }}</div>
