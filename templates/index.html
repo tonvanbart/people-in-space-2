@@ -56,6 +56,12 @@
 </head>
 <body>
     <h1>People in Space</h1>
+    Overview of people currently in space. This page is based on data available at:
+    <a href="https://corquaid.github.io/international-space-station-APIs/JSON/people-in-space.json">https://corquaid.github.io/international-space-station-APIs/JSON/people-in-space.json</a>
+    with credit due to the maintainers of that repo. 
+    The data is re-read and the page refreshed once every 24 hours.
+    <br>
+    Source code is available on <a href="https://github.com/tonvanbart/people-in-space-2">GitHub</a>.
     {% for spacecraft, people in groups.items() %}
     <h2>{{ spacecraft }}</h2>
     <div class="cards">
